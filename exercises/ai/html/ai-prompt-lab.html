@@ -1,45 +1,194 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Prompt Lab Activity</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Prompt Lab</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #1a1a2e;
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 2rem;
+    }
+    h2 {
+      color: #1a1a2e;
+      border-bottom: 3px solid #00d4ff;
+      padding-bottom: 10px;
+    }
+
+    /* Table Styling */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 2rem 0;
+      background: white;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 15px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: #1a1a2e;
+      color: white;
+    }
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    /* Form Styling */
+    form {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      margin: 2rem 0;
+    }
+    label {
+      display: block;
+      margin: 1rem 0 0.5rem;
+      font-weight: bold;
+    }
+    input[type="text"], textarea {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    textarea {
+      height: 120px;
+      resize: vertical;
+    }
+    button {
+      background-color: #00d4ff;
+      color: #1a1a2e;
+      padding: 14px 32px;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 1.5rem;
+    }
+    button:hover {
+      background-color: #00b8e0;
+    }
+
+    /* Safety Tips */
+    .safety-tips {
+      background: #fff3cd;
+      padding: 2rem;
+      border-radius: 12px;
+      margin: 3rem 0;
+    }
+
+    footer {
+      background-color: #1a1a2e;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 4rem;
+    }
+  </style>
 </head>
 <body>
-  <h1>AI Prompt Lab</h1>
-  <p>Students will enhance this page by adding more structure and content.</p>
 
-  <hr>
+  <header>
+    <h1>AI Prompt Lab</h1>
+    <p>Welcome — Good prompts can help users get better responses from AI systems.</p>
+  </header>
 
-  <h2>Student Tasks</h2>
-  <ol>
-    <li>Add a heading called "Prompt Examples".</li>
-    <li>Add a table with 3 rows showing Prompt, Goal, and Result.</li>
-    <li>Add a form with:
+  <div class="container">
+
+    <!-- Task 1: Prompt Examples Heading -->
+    <h2>Prompt Examples</h2>
+
+    <!-- Task 2: Table with Prompt, Goal, and Result -->
+    <table>
+      <thead>
+        <tr>
+          <th>Prompt</th>
+          <th>Goal</th>
+          <th>Result</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Write a friendly email inviting my team to a brainstorming session about improving our website.</td>
+          <td>Improve team communication</td>
+          <td>Clear, professional, and engaging email draft</td>
+        </tr>
+        <tr>
+          <td>Explain quantum computing like I'm 10 years old.</td>
+          <td>Simplify complex topics</td>
+          <td>Easy-to-understand analogy with everyday examples</td>
+        </tr>
+        <tr>
+          <td>Create a weekly meal plan for a vegetarian family of 4 on a $80 budget.</td>
+          <td>Help with meal planning</td>
+          <td>Practical, budget-friendly 7-day meal plan</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Task 3: Form -->
+    <h2>Share Your Prompt Idea</h2>
+    <form>
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="prompt">Your Prompt Idea:</label>
+      <textarea id="prompt" placeholder="Describe your prompt idea here..." required></textarea>
+
+      <button type="submit">Submit Prompt</button>
+    </form>
+
+    <!-- Task 4: AI Safety Tips -->
+    <div class="safety-tips">
+      <h2>AI Safety Tips</h2>
       <ul>
-        <li>A text input for name</li>
-        <li>A textarea for prompt idea</li>
-        <li>A submit button</li>
+        <li>Always double-check important facts and numbers provided by AI.</li>
+        <li>Never share personal or sensitive information in your prompts.</li>
+        <li>Be specific in your prompts to get more accurate and useful responses.</li>
+        <li>Use AI as a helpful tool, not as a replacement for your own thinking and judgment.</li>
+        <li>Be aware that AI can sometimes produce biased or incorrect information.</li>
       </ul>
-    </li>
-    <li>Add a section called "AI Safety Tips" with an unordered list.</li>
-    <li>Add a link to an AI-related resource.</li>
-  </ol>
+    </div>
 
-  <hr>
-
-  <section>
-    <h2>Welcome</h2>
+    <!-- Task 5: Link to an AI-related resource -->
+    <h2>Learn More</h2>
     <p>
-      Good prompts can help users get better responses from AI systems.
+      Want to improve your prompting skills? Check out this excellent free resource: 
+      <a href="https://www.promptingguide.ai/" target="_blank" style="color: #00d4ff; font-weight: bold;">
+        PromptingGuide.ai
+      </a>
     </p>
-  </section>
 
-  <!-- STUDENTS:
-       Add a table here
-       Add a form here
-       Add an unordered list here
-       Add a link here
-  -->
+  </div>
+
+  <footer>
+    <p>&copy; 2026 AI Prompt Lab. Built for educational purposes.</p>
+  </footer>
+
 </body>
 </html>

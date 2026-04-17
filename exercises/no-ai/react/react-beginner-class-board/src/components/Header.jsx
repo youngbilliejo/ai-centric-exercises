@@ -1,8 +1,8 @@
         export default function Header() {
           return (
             <header className="card header">
-              <h1>Class Board</h1>
-              <p>Edit this header for your bootcamp or beginner course.</p>
+              <h1>Life lesson</h1>
+              <p>FInd a better structured program than this one.</p>
             </header>
           )
         }

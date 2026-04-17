@@ -1,4 +1,4 @@
-        const hobbies = ['Reading', 'Gaming', 'Music']
+        const hobbies = ['Hunting', 'Catching crayfish', 'Sniffing butts']
 
         export default function HobbyList() {
           return (

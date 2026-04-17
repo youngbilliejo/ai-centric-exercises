@@ -1,8 +1,8 @@
         export default function Header() {
           return (
             <header className="card header">
-              <h1>My React Profile</h1>
-              <p>Edit the components below to make this page your own.</p>
+              <h1>My dog's profile</h1>
+              <p>information as follows on Hunter.</p>
             </header>
           )
         }

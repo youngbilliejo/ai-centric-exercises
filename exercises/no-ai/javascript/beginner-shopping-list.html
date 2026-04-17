@@ -28,13 +28,14 @@
 
   <button onclick="runShoppingList()">Show Shopping List</button>
   <div id="output" class="box">Output will appear here.</div>
-
+<button onclick="needToDoList()">Need to do List</button>
+<div id="output2" class="box">Second list will appear here.</div>
   <script>
     function runShoppingList() {
       const output = document.getElementById("output");
 
       // STUDENTS: replace this starter solution with your own work
-      const shoppingList = ["Milk", "Bread", "Eggs", "Apples", "Rice"];
+      const shoppingList = ["peanut butter", "flour", "butter", "carrots", "new saddle"];
 
       function showListCount() {
         return shoppingList.length;
@@ -49,6 +50,28 @@
 
       output.innerHTML = html;
     }
+
+function needToDoList() {
+      const output = document.getElementById("output2");
+
+      // STUDENTS: replace this starter solution with your own work
+      const needToDoList = ["Get thru skool", "get a job", "find land", "build a shouse", "make a new garden"];
+
+      function showListCount() {
+        return needToDoList.length;
+      }
+
+      let html = "<strong>Need to do List:</strong><ul>";
+      for (let i = 0; i < needToDoList.length; i++) {
+        html += "<li>" + needToDoList[i] + "</li>";
+      }
+      html += "</ul>";
+      html += "<strong>Total Items:</strong> " + showListCount();
+
+      output.innerHTML = html;
+    }
+
+
   </script>
 </body>
 </html>

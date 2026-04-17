@@ -1,65 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI Chat Helper Activity</title>
   <style>
-    body { font-family: Arial, sans-serif; margin: 30px; line-height: 1.5; }
-    .box { border: 1px solid #ccc; padding: 16px; margin-top: 20px; border-radius: 8px; }
-    button { padding: 10px 16px; cursor: pointer; }
-    #output { margin-top: 15px; white-space: pre-line; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f0f4f8;
+      color: #333;
+    }
+    h1 {
+      color: #1a1a2e;
+      text-align: center;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    #output {
+      background-color: #f8f9fa;
+      border: 2px dashed #00d4ff;
+      padding: 20px;
+      min-height: 300px;
+      border-radius: 10px;
+      margin-top: 20px;
+      white-space: pre-line;
+      font-family: monospace;
+    }
+    button {
+      background-color: #00d4ff;
+      color: #1a1a2e;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    button:hover {
+      background-color: #00b8e0;
+    }
   </style>
 </head>
 <body>
-  <h1>AI Chat Helper Activity</h1>
-  <p>Open this file in a browser and complete the tasks inside the script section.</p>
 
-  <div class="box">
-    <h2>Student Tasks</h2>
-    <ol>
-      <li>Create a variable called <code>appName</code>.</li>
-      <li>Create a function called <code>greetUser</code>.</li>
-      <li>Create an array called <code>features</code> with at least 3 items.</li>
-      <li>Use a loop to display each feature.</li>
-      <li>Create an object called <code>aiTool</code>.</li>
-    </ol>
+  <div class="container">
+    <h1>AI Chat Helper Activity</h1>
+    <p><strong>Instructions:</strong> Open this file in a browser and complete the tasks inside the script section.</p>
+    
+    <h2>Run Activity</h2>
+    <button onclick="runActivity()">Run Activity</button>
+    
+    <!-- Output will appear here -->
+    <div id="output">Output will appear here.</div>
   </div>
 
-  <button onclick="runActivity()">Run Activity</button>
-  <div id="output" class="box">Output will appear here.</div>
-
   <script>
-    function runActivity() {
-      const output = document.getElementById("output");
+    // ==================== STUDENT TASKS ====================
 
-      // STUDENTS: replace this starter solution with your own work
-      const appName = "SmartWriter AI";
+    // Task 1: Create a variable called appName
+    let appName = "AI Chat Helper";
 
-      function greetUser() {
-        return "Welcome to " + appName + "!";
-      }
-
-      const features = ["Text generation", "Idea suggestions", "Grammar help"];
-
-      const aiTool = {
-        name: appName,
-        version: "1.0",
-        purpose: "Help users write faster"
-      };
-
-      let result = greetUser() + "\n\nFeatures:\n";
-      for (let i = 0; i < features.length; i++) {
-        result += "- " + features[i] + "\n";
-      }
-
-      result += "\nTool Info:\n";
-      result += "Name: " + aiTool.name + "\n";
-      result += "Version: " + aiTool.version + "\n";
-      result += "Purpose: " + aiTool.purpose;
-
-      output.textContent = result;
+    // Task 2: Create a function called greetUser
+    function greetUser(name) {
+      return `Hello ${name}! Welcome to ${appName}. How can I assist you today?`;
     }
+
+    // Task 3: Create an array called features with at least 3 items
+    const features = [
+      "Smart Response Generation",
+      "Context-Aware Conversations",
+      "Multi-Language Support"
+    ];
+
+    // Task 5: Create an object called aiTool
+    const aiTool = {
+      name: "ChatMaster AI",
+      version: "2.1",
+      purpose: "Helping students learn and practice JavaScript while using AI",
+      creator: "AI Prompt Lab"
+    };
+
+    // Function to run all tasks and display output
+    function runActivity() {
+      const outputDiv = document.getElementById("output");
+      let output = "";
+
+      output += "=== AI Chat Helper Activity Results ===\n\n";
+      
+      // Show appName (Task 1)
+      output += `1. App Name: ${appName}\n\n`;
+
+      // Call greetUser function (Task 2)
+      output += `2. ${greetUser("Student")}\n\n`;
+
+      // Display features using a loop (Task 4)
+      output += "3. Features:\n";
+      for (let i = 0; i < features.length; i++) {
+        output += `   • ${features[i]}\n`;
+      }
+      output += "\n";
+
+      // Display aiTool object (Task 5)
+      output += "4. AI Tool Details:\n";
+      output += `   Name: ${aiTool.name}\n`;
+      output += `   Version: ${aiTool.version}\n`;
+      output += `   Purpose: ${aiTool.purpose}\n`;
+      output += `   Creator: ${aiTool.creator}\n`;
+
+      // Final message
+      output += "\n✅ All student tasks completed successfully!";
+
+      // Display the output
+      outputDiv.textContent = output;
+    }
+
+    // Optional: Auto-run when page loads (for convenience)
+    // window.onload = runActivity;
   </script>
+
 </body>
 </html>

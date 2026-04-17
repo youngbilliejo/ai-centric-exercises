@@ -1,40 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Landing Page Activity</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIForge - Smart AI Assistant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background-color: #1a1a2e;
+      color: white;
+      padding: 1rem 0;
+    }
+    nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 2rem;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .nav-links a:hover {
+      color: #00d4ff;
+    }
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      color: white;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+    .demo-btn {
+      background-color: #00d4ff;
+      color: #1a1a2e;
+      padding: 14px 32px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .demo-btn:hover {
+      background-color: #00b8e0;
+      transform: scale(1.05);
+    }
+    .ai-image {
+      width: 100%;
+      max-width: 600px;
+      margin: 2rem auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .why-section {
+      max-width: 1000px;
+      margin: 4rem auto;
+      padding: 0 2rem;
+    }
+    .why-section h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      color: #1a1a2e;
+    }
+    .why-section ul {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      gap: 1.5rem;
+    }
+    .why-section li {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      font-size: 1.1rem;
+    }
+    footer {
+      background-color: #1a1a2e;
+      color: white;
+      text-align: center;
+      padding: 2rem 0;
+      margin-top: 4rem;
+    }
+  </style>
 </head>
 <body>
-  <h1>AI Product Landing Page</h1>
-  <p>This file is for students to practice adding common HTML elements.</p>
 
-  <hr>
+  <!-- Task 1: Navigation -->
+  <header>
+    <nav>
+      <div class="logo">AIForge</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <h2>Student Tasks</h2>
-  <ol>
-    <li>Add a navigation section with links for Home, Features, Pricing, and Contact.</li>
-    <li>Add an image that represents AI or technology.</li>
-    <li>Add a section called "Why Use AI?" with at least 3 bullet points.</li>
-    <li>Add a button that says "Try the Demo".</li>
-    <li>Add a footer with a copyright message.</li>
-  </ol>
-
-  <hr>
-
-  <section>
-    <h2>About Our AI Tool</h2>
-    <p>
-      Our AI platform helps teams write content, organize ideas, and improve productivity.
-    </p>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Supercharge Your Productivity with AI</h1>
+    <p>About Our AI Tool: Our AI platform helps teams write content, organize ideas, and improve productivity.</p>
+    
+    <!-- Task 4: Try the Demo Button -->
+    <button class="demo-btn">Try the Demo</button>
   </section>
 
-  <!-- STUDENTS:
-       Add your navigation here
-       Add your image here
-       Add your bullet list here
-       Add your button here
-       Add your footer here
-  -->
+  <!-- Task 2: AI/Technology Image -->
+  <img src="https://source.unsplash.com/random/1200x600/?ai,technology" 
+       alt="AI Technology Illustration" 
+       class="ai-image">
+
+  <!-- Task 3: Why Use AI? Section -->
+  <section class="why-section">
+    <h2>Why Use AI?</h2>
+    <ul>
+      <li><strong>Save Time:</strong> Automate repetitive writing tasks and generate high-quality content in seconds.</li>
+      <li><strong>Boost Creativity:</strong> Get fresh ideas and overcome writer's block with intelligent suggestions.</li>
+      <li><strong>Increase Productivity:</strong> Organize thoughts, summarize documents, and improve team collaboration effortlessly.</li>
+      <li><strong>Professional Results:</strong> Produce polished, error-free content that impresses clients and stakeholders.</li>
+    </ul>
+  </section>
+
+  <!-- Task 5: Footer -->
+  <footer>
+    <p>&copy; 2026 AIForge. All rights reserved.</p>
+  </footer>
+
 </body>
 </html>

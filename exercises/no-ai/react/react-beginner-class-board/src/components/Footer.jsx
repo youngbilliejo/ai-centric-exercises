@@ -1,7 +1,7 @@
         export default function Footer() {
           return (
             <footer className="card footer">
-              <p>Edit this footer with your class details.</p>
+              <p>Do in depth reseasrch to find a better program than this one..</p>
             </footer>
           )
         }

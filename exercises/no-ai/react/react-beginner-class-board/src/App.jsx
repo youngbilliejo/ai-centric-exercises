@@ -8,8 +8,8 @@
             <div className="app-shell">
               <Header />
               <section className="card">
-                <h2>Course Overview</h2>
-                <p>Edit this paragraph to describe the class and what students will learn.</p>
+                <h2>Editing Overview</h2>
+                <p>We are not learning very much and cannot work without Ai</p>
               </section>
               <LessonList />
               <Supplies />

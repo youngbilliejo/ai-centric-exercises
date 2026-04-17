@@ -1,54 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI Prompt Score Activity</title>
   <style>
-    body { font-family: Arial, sans-serif; margin: 30px; line-height: 1.5; }
-    .box { border: 1px solid #ccc; padding: 16px; margin-top: 20px; border-radius: 8px; }
-    button { padding: 10px 16px; cursor: pointer; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f0f4f8;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #1a1a2e;
+    }
+    #output {
+      background-color: #f8f9fa;
+      border: 2px dashed #00d4ff;
+      padding: 25px;
+      min-height: 280px;
+      border-radius: 10px;
+      margin: 20px 0;
+      font-family: monospace;
+      white-space: pre-line;
+      line-height: 1.6;
+    }
+    button {
+      background-color: #00d4ff;
+      color: #1a1a2e;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #00b8e0;
+    }
+    .example-prompts {
+      margin-top: 30px;
+    }
+    .example-prompts button {
+      margin: 5px;
+    }
   </style>
 </head>
 <body>
-  <h1>AI Prompt Score Activity</h1>
-  <p>This browser-based activity lets students test prompt scoring logic.</p>
 
-  <div class="box">
-    <h2>Student Tasks</h2>
-    <ol>
-      <li>Create a variable called <code>promptText</code>.</li>
-      <li>Create a variable called <code>score</code>.</li>
-      <li>Write a function called <code>evaluatePrompt</code>.</li>
-      <li>If the score is 8 or higher, return <code>Strong prompt</code>.</li>
-      <li>Otherwise, return <code>Needs improvement</code>.</li>
-    </ol>
+  <div class="container">
+    <h1>AI Prompt Score Activity</h1>
+    <p>This browser-based activity lets students test prompt scoring logic.</p>
+
+    <h2>Check Prompt Score</h2>
+    <button onclick="runActivity()">Run Activity</button>
+
+    <!-- Output Area -->
+    <div id="output">Output will appear here.</div>
+
+    <div class="example-prompts">
+      <p><strong>Try these example prompts:</strong></p>
+      <button onclick="testExample(1)">Example 1: Basic Prompt</button>
+      <button onclick="testExample(2)">Example 2: Good Prompt</button>
+      <button onclick="testExample(3)">Example 3: Excellent Prompt</button>
+    </div>
   </div>
 
-  <button onclick="runScore()">Check Prompt Score</button>
-  <div id="output" class="box">Output will appear here.</div>
-
   <script>
-    function runScore() {
-      const output = document.getElementById("output");
+    // ==================== STUDENT TASKS ====================
 
-      // STUDENTS: replace this starter solution with your own work
-      const promptText = "Write a short product description for a new AI notebook.";
-      const score = 9;
+    // Task 1: Create a variable called promptText
+    let promptText = "Explain how photosynthesis works in simple terms and give 3 real-world examples.";
 
-      function evaluatePrompt(scoreValue) {
-        if (scoreValue >= 8) {
-          return "Strong prompt";
-        } else {
-          return "Needs improvement";
-        }
+    // Task 2: Create a variable called score
+    let score = 9;
+
+    // Task 3: Write a function called evaluatePrompt
+    function evaluatePrompt() {
+      // Task 4 & 5: Check score and return appropriate message
+      if (score >= 8) {
+        return "Strong prompt";
+      } else {
+        return "Needs improvement";
+      }
+    }
+
+    // Main function to run the activity and display results
+    function runActivity() {
+      const outputDiv = document.getElementById("output");
+      let output = "=== AI Prompt Score Activity ===\n\n";
+
+      output += `Prompt Text:\n"${promptText}"\n\n`;
+      output += `Score: ${score}/10\n\n`;
+      output += `Evaluation: ${evaluatePrompt()}\n\n`;
+
+      if (score >= 8) {
+        output += "✅ Great job! This is a strong, clear, and effective prompt.";
+      } else {
+        output += "⚠️ This prompt could be improved. Try making it more specific or detailed.";
       }
 
-      output.innerHTML =
-        "<strong>Prompt:</strong> " + promptText + "<br><br>" +
-        "<strong>Score:</strong> " + score + "<br>" +
-        "<strong>Evaluation:</strong> " + evaluatePrompt(score);
+      outputDiv.textContent = output;
     }
+
+    // Bonus: Function to test different example prompts
+    function testExample(exampleNumber) {
+      const outputDiv = document.getElementById("output");
+      let output = "";
+
+      if (exampleNumber === 1) {
+        promptText = "Tell me about dogs.";
+        score = 4;
+        output = "=== Example 1: Basic Prompt ===\n\n";
+      } else if (exampleNumber === 2) {
+        promptText = "Write a short story about a brave dog who saves a child from danger.";
+        score = 7;
+        output = "=== Example 2: Good Prompt ===\n\n";
+      } else if (exampleNumber === 3) {
+        promptText = "Explain how photosynthesis works in simple terms for a 10-year-old. Include the role of sunlight, water, and carbon dioxide, and give 3 real-world examples of plants that use this process.";
+        score = 9;
+        output = "=== Example 3: Excellent Prompt ===\n\n";
+      }
+
+      output += `Prompt Text:\n"${promptText}"\n\n`;
+      output += `Score: ${score}/10\n\n`;
+      output += `Evaluation: ${evaluatePrompt()}\n`;
+
+      outputDiv.textContent = output;
+    }
+
+    // Auto-run the main activity when the page loads
+    window.onload = runActivity;
   </script>
+
 </body>
 </html>
